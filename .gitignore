@@ -1,0 +1,16 @@
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+/database/*.sqlite
+/storage/app/private/*
+!/storage/app/private/.gitignore
+.vscode/
+.idea/
+Thumbs.db

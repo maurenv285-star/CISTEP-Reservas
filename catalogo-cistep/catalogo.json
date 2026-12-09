@@ -1,0 +1,17 @@
+[
+  ["Laboratorio de Computación 1", 30, "computacion-1", "Computer Lab Picture.jpg", "Yusongc", "BY-SA 4.0"],
+  ["Laboratorio de Computación 2", 30, "computacion-2", "COMPUTER LABS.jpg", "Mailane vanesa", "CC0 1.0"],
+  ["Laboratorio de Informática", 30, "informatica", "Computer lab cubicles.webp", "Wikideas1", "CC0 1.0"],
+  ["Laboratorio de Redes", 45, "redes", "Server Rack with Spaghetti-Like Mass of Network Cables.jpg", "Kim Scarborough", "BY-SA 2.0"],
+  ["Laboratorio de Robótica", 50, "robotica", "Robot arm works on a small component in a lab setting.jpg", "Shixart1985", "BY 2.0"],
+  ["Laboratorio de Física", 35, "fisica", "Optical instruments.jpg", "2007siddharthsingh2006", "CC0 1.0"],
+  ["Laboratorio de Química", 40, "quimica", "Chemistry Lab at a Highschool.jpg", "Allan Cao", "BY-SA 4.0"],
+  ["Laboratorio de Electrónica", 45, "electronica", "Electronics Laboratory.jpg", "Psthaker10", "BY-SA 4.0"],
+  ["Sala Multimedia", 70, "sala-multimedia", "Conference room.jpg", "Mohammed Ahmed 123", "BY-SA 4.0"],
+  ["Auditorio CISTEP", 100, "auditorio", "Empty seats.jpg", "ProjectManhattan", "BY-SA 3.0"],
+  ["Proyector Epson X200", 35, "proyector-1", "Epson EB-U04-5358.jpg", "Raimond Spekking", "BY-SA 4.0"],
+  ["Proyector BenQ MX560", 35, "proyector-2", "BenQ DLP projector MP515 20101213.jpg", "Aivar Luist", "Dominio público"],
+  ["Laptop Institucional Lenovo", 20, "laptop", "IBM Lenovo ThinkPad T60.jpg", "Enrico Guazzini", "BY-SA 3.0"],
+  ["Kit de Robótica Arduino", 15, "kit-robotica", "Arduino circuit with speaker, LEDs, protoboard and jumpers.jpg", "GlauberSantiagoUFSCar", "BY-SA 4.0"],
+  ["Impresora 3D", 20, "impresora-3d", "3DprinterPrinting.jpg", "NicolasVenturini", "BY-SA 4.0"]
+]

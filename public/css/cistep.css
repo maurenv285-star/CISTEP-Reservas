@@ -1,0 +1,87 @@
+/* CISTEP – estilos compartidos. Azul institucional #1B3A57, detalle dorado #C19A6B. */
+:root{
+  --c-navy:#1B3A57; --c-navy-2:#24496d; --c-gold:#C19A6B; --c-gold-d:#A67C52;
+  --c-bg:#f5f7fa; --c-line:#e5e9ef; --c-text:#1f2d3d; --c-muted:#6b7a8c;
+}
+*{box-sizing:border-box}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--c-bg);color:var(--c-text);margin:0}
+a{color:var(--c-navy)}
+
+/* Barra lateral */
+.sidebar{width:248px;height:100vh;position:fixed;left:0;top:0;display:flex;flex-direction:column;
+  overflow-y:auto;overflow-x:hidden;z-index:1030;background:var(--c-navy);padding:22px 16px;scrollbar-width:thin}
+.sidebar .logo{color:#fff;font-size:24px;font-weight:700;line-height:1.1;margin:0 8px 22px;letter-spacing:.5px}
+.sidebar .logo span{color:var(--c-gold)}
+.sidebar .menu-title{color:#ffffff80;font-size:12px;text-transform:uppercase;letter-spacing:.8px;margin:16px 10px 6px}
+.sidebar a,.sidebar form button{display:flex;align-items:center;gap:11px;color:#e8f0f7;text-decoration:none;
+  padding:10px 12px;border-radius:10px;margin-bottom:3px;font-size:14.5px;transition:background .15s}
+.sidebar a:hover,.sidebar form button:hover{background:rgba(255,255,255,.1);color:#fff}
+.sidebar a.active{background:rgba(193,154,107,.22);color:#fff;box-shadow:inset 3px 0 0 var(--c-gold)}
+.sidebar i{font-size:17px;width:20px;text-align:center}
+.sidebar form{margin-top:auto;padding-top:12px}
+.sidebar form button{background:transparent;border:0;width:100%;text-align:left;cursor:pointer}
+
+/* Contenido */
+.main-content{margin-left:248px;min-width:0;padding:24px 28px}
+.main-content>*{min-width:0}
+.topbar{background:#fff;border:1px solid var(--c-line);border-radius:14px;padding:12px 20px;margin-bottom:22px;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.user-box{display:flex;align-items:center;gap:10px}
+.avatar{width:40px;height:40px;border-radius:50%;background:var(--c-navy);color:#fff;display:flex;
+  justify-content:center;align-items:center;font-weight:700}
+
+.page-head{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.page-head h2,.page-head h3{margin:0;color:var(--c-navy);font-weight:700}
+.page-head p{margin:2px 0 0;color:var(--c-muted)}
+
+/* Tarjetas y tablas */
+.dashboard-card,.panel{background:#fff;border:1px solid var(--c-line);border-radius:14px;box-shadow:0 1px 3px rgba(20,40,60,.05)}
+.dashboard-card{overflow:hidden}
+.panel{padding:20px}
+.table-container{background:#fff;border:1px solid var(--c-line);border-radius:14px;padding:18px;
+  box-shadow:0 1px 3px rgba(20,40,60,.05);min-width:0;overflow-x:auto}
+.table{--bs-table-bg:transparent;margin-bottom:0}
+.table thead th{font-size:12px;text-transform:uppercase;letter-spacing:.4px;color:var(--c-muted);
+  border-bottom:1px solid var(--c-line);font-weight:600;white-space:nowrap}
+.table td{vertical-align:middle;border-color:var(--c-line)}
+.stat-card{display:flex;align-items:center;gap:14px;padding:16px 18px}
+.stat-card .icon{width:44px;height:44px;border-radius:12px;background:#eef3f8;color:var(--c-navy);display:flex;
+  justify-content:center;align-items:center;font-weight:700}
+.stat-card .num{font-size:25px;font-weight:800;color:var(--c-navy);line-height:1}
+.stat-card .lbl{font-size:12px;color:var(--c-muted)}
+
+/* Botones */
+.btn-custom{background:var(--c-gold);color:#fff;border:0;font-weight:600;border-radius:9px;padding:8px 16px}
+.btn-custom:hover{background:var(--c-gold-d);color:#fff}
+.btn-navy{background:var(--c-navy);color:#fff;border:0;border-radius:9px;font-weight:600}
+.btn-navy:hover{background:var(--c-navy-2);color:#fff}
+.btn-sm{border-radius:8px}
+.actions{display:flex;flex-wrap:wrap;gap:6px}
+.actions .btn{white-space:nowrap}
+
+/* Estados discretos */
+.badge-soft{display:inline-block;font-weight:600;font-size:12px;border-radius:999px;padding:4px 9px;border:1px solid transparent;white-space:nowrap}
+.badge-soft.ok{background:#e7f6ee;color:#16794a;border-color:#c9ebd8}
+.badge-soft.warn{background:#fff6e0;color:#8a6410;border-color:#f3e0ac}
+.badge-soft.danger{background:#fdeaea;color:#a12b2b;border-color:#f5c9c9}
+.badge-soft.info{background:#e8f1fc;color:#24568a;border-color:#cfdef0}
+.badge-soft.muted{background:#eef0f3;color:#5b6674;border-color:#dde1e6}
+
+/* Recursos */
+.res-card{display:flex;flex-direction:column;height:100%;overflow:hidden}
+.res-card .cover{aspect-ratio:16/10;width:100%;object-fit:cover;background:#e9eef4;display:block}
+.res-card .body{padding:14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.res-chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--c-line);
+  border-radius:12px;padding:5px 8px 5px 5px;font-size:13px}
+.res-chip img{width:34px;height:34px;object-fit:cover;border-radius:6px}
+
+.modal-dialog{width:calc(100% - 1.5rem);margin:1rem auto}
+.modal-content{max-height:calc(100vh - 2rem);overflow-y:auto;border:0;border-radius:16px}
+.modal-body{overflow-wrap:anywhere}
+
+.resource-modal{--bs-modal-margin:1rem}
+.resource-modal .modal-dialog-scrollable .modal-content{max-height:100%}
+
+@media print{.sidebar,.topbar,.no-print{display:none!important}.main-content{padding:0!important;margin:0!important}body{background:#fff!important}}
+@media (max-width:900px){.sidebar{width:210px}.main-content{margin-left:210px;padding:16px}}
+@media (max-width:640px){.sidebar{position:relative;width:100%;height:auto;max-height:45vh}.main-content{margin-left:0;padding:12px}}

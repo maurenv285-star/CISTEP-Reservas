@@ -1,0 +1,35 @@
+{
+  "database_path": "database/database.sqlite",
+  "confirmed_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "preserved_ids": [
+    6,
+    7
+  ],
+  "attachment_reservation_ids": [
+    6,
+    7
+  ],
+  "integrity_check": "ok",
+  "foreign_key_violations": 0,
+  "sha256": {
+    "database.sqlite": "69528c9aee6ea533ab3a5a02f49bd061c9ead0572d1b59b864c143737d503782",
+    "adjuntos/comprobantes/673439a3-f17a-4b3c-877d-d3be55d35e03.png": "168f3bd22e70ddfc33b0e96b8ac88b83155b98ad043fed6462dbb342d384ff19",
+    "adjuntos/comprobantes/dbdb6804-ab9c-4d19-a6a1-e3a7f09223bd.png": "168f3bd22e70ddfc33b0e96b8ac88b83155b98ad043fed6462dbb342d384ff19"
+  }
+}
